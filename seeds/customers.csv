@@ -1,0 +1,340 @@
+customer_id,name,city,risk_segment,updated_at
+C0001,Dewi Santoso,Bogor,low,2024-01-01
+C0002,Dewi Nugroho,Tangerang,medium,2024-01-01
+C0002,Dewi Nugroho,Tangerang Selatan,medium,2026-01-10
+C0003,Fitri Nugroho,Bekasi,medium,2024-01-01
+C0004,Lia Lestari,Jakarta Barat,medium,2024-01-01
+C0005,Budi Wijaya,Jakarta Timur,low,2024-01-01
+C0006,Yudi Pratama,Tangerang,low,2024-01-01
+C0007,Rina Setiawan,Bogor,high,2024-01-01
+C0008,Dewi Kusuma,Tangerang,medium,2024-01-01
+C0009,Rina Setiawan,Depok,medium,2024-01-01
+C0009,Rina Setiawan,Bogor,medium,2026-03-24
+C0010,Agus Lestari,Tangerang,low,2024-01-01
+C0011,Rina Wijaya,Jakarta Selatan,low,2024-01-01
+C0012,Agus Setiawan,Tangerang Selatan,medium,2024-01-01
+C0013,Wahyu Kusuma,Bogor,high,2024-01-01
+C0014,Fitri Saputra,Bekasi,low,2024-01-01
+C0014,Fitri Saputra,Jakarta Timur,low,2026-07-16
+C0015,Andi Pratama,Depok,high,2024-01-01
+C0016,Yudi Lestari,Jakarta Barat,low,2024-01-01
+C0017,Wahyu Wijaya,Bogor,low,2024-01-01
+C0018,Andi Setiawan,Jakarta Timur,high,2024-01-01
+C0019,Fitri Wijaya,Bandung,low,2024-01-01
+C0020,Dewi Wijaya,Tangerang Selatan,medium,2024-01-01
+C0021,Agus Kusuma,Jakarta Timur,medium,2024-01-01
+C0022,Andi Nugroho,Bekasi,medium,2024-01-01
+C0022,Andi Nugroho,Jakarta Selatan,medium,2026-05-15
+C0023,Dewi Hidayat,Jakarta Timur,low,2024-01-01
+C0023,Dewi Hidayat,Bogor,low,2026-10-26
+C0024,Nurul Nugroho,Tangerang,high,2024-01-01
+C0025,Hendra Wijaya,Jakarta Selatan,medium,2024-01-01
+C0026,Budi Setiawan,Jakarta Selatan,low,2024-01-01
+C0026,Budi Setiawan,Jakarta Timur,low,2026-04-11
+C0027,Fitri Santoso,Depok,high,2024-01-01
+C0028,Agus Rahayu,Tangerang,high,2024-01-01
+C0029,Rizky Wijaya,Jakarta Barat,high,2024-01-01
+C0030,Lia Lestari,Bandung,medium,2024-01-01
+C0031,Maya Kusuma,Jakarta Selatan,low,2024-01-01
+C0032,Dewi Lestari,Depok,low,2024-01-01
+C0032,Dewi Lestari,Bogor,low,2026-01-12
+C0033,Budi Pratama,Bekasi,low,2024-01-01
+C0034,Yudi Pratama,Bandung,low,2024-01-01
+C0035,Hendra Nugroho,Tangerang Selatan,medium,2024-01-01
+C0036,Ayu Lestari,Jakarta Barat,high,2024-01-01
+C0037,Dewi Kusuma,Jakarta Selatan,low,2024-01-01
+C0038,Sari Pratama,Bekasi,low,2024-01-01
+C0039,Dewi Lestari,Depok,low,2024-01-01
+C0040,Lia Wijaya,Bogor,low,2024-01-01
+C0041,Agus Rahayu,Bandung,low,2024-01-01
+C0042,Budi Pratama,Depok,low,2024-01-01
+C0043,Hendra Kusuma,Bekasi,low,2024-01-01
+C0043,Hendra Kusuma,Jakarta Barat,low,2026-02-27
+C0044,Wahyu Hidayat,Jakarta Timur,medium,2024-01-01
+C0045,Ayu Wijaya,Depok,low,2024-01-01
+C0046,Sari Saputra,Bekasi,low,2024-01-01
+C0047,Nurul Santoso,Bandung,low,2024-01-01
+C0048,Agus Lestari,Jakarta Timur,low,2024-01-01
+C0049,Fitri Setiawan,Bekasi,medium,2024-01-01
+C0050,Yudi Hidayat,Depok,medium,2024-01-01
+C0051,Andi Kusuma,Tangerang Selatan,medium,2024-01-01
+C0052,Yudi Pratama,Bekasi,low,2024-01-01
+C0053,Dewi Pratama,Bandung,low,2024-01-01
+C0054,Rina Pratama,Depok,low,2024-01-01
+C0055,Maya Setiawan,Bandung,low,2024-01-01
+C0056,Maya Pratama,Tangerang Selatan,low,2024-01-01
+C0057,Rizky Hidayat,Bogor,medium,2024-01-01
+C0058,Hendra Hidayat,Bandung,low,2024-01-01
+C0059,Sari Pratama,Jakarta Timur,high,2024-01-01
+C0059,Sari Pratama,Jakarta Selatan,high,2025-10-12
+C0060,Andi Wijaya,Jakarta Barat,medium,2024-01-01
+C0061,Budi Pratama,Tangerang,high,2024-01-01
+C0062,Rizky Nugroho,Bekasi,high,2024-01-01
+C0063,Rizky Kusuma,Tangerang Selatan,low,2024-01-01
+C0064,Sari Saputra,Depok,medium,2024-01-01
+C0065,Rina Nugroho,Jakarta Timur,high,2024-01-01
+C0066,Fitri Wijaya,Tangerang Selatan,high,2024-01-01
+C0066,Fitri Wijaya,Jakarta Timur,high,2026-07-27
+C0067,Fitri Hidayat,Tangerang Selatan,medium,2024-01-01
+C0067,Fitri Hidayat,Bekasi,medium,2026-09-25
+C0068,Fitri Lestari,Jakarta Barat,low,2024-01-01
+C0069,Fitri Lestari,Bekasi,medium,2024-01-01
+C0070,Andi Pratama,Bogor,low,2024-01-01
+C0071,Yudi Santoso,Tangerang,high,2024-01-01
+C0072,Andi Santoso,Tangerang,medium,2024-01-01
+C0073,Yudi Kusuma,Bandung,low,2024-01-01
+C0074,Hendra Hidayat,Bekasi,medium,2024-01-01
+C0074,Hendra Hidayat,Bogor,medium,2026-06-08
+C0075,Lia Pratama,Jakarta Selatan,medium,2024-01-01
+C0076,Dewi Hidayat,Bandung,low,2024-01-01
+C0077,Dimas Hidayat,Bandung,low,2024-01-01
+C0078,Dimas Wijaya,Bogor,low,2024-01-01
+C0079,Maya Hidayat,Depok,low,2024-01-01
+C0080,Yudi Rahayu,Jakarta Barat,low,2024-01-01
+C0081,Ayu Wijaya,Tangerang,low,2024-01-01
+C0082,Yudi Pratama,Depok,medium,2024-01-01
+C0083,Hendra Wijaya,Bekasi,low,2024-01-01
+C0084,Agus Rahayu,Jakarta Timur,high,2024-01-01
+C0085,Dimas Rahayu,Jakarta Timur,low,2024-01-01
+C0086,Budi Pratama,Jakarta Timur,low,2024-01-01
+C0087,Wahyu Santoso,Bandung,low,2024-01-01
+C0088,Wahyu Wijaya,Jakarta Barat,medium,2024-01-01
+C0089,Yudi Rahayu,Bandung,low,2024-01-01
+C0090,Wahyu Wijaya,Jakarta Barat,low,2024-01-01
+C0091,Andi Nugroho,Jakarta Barat,medium,2024-01-01
+C0092,Agus Hidayat,Depok,low,2024-01-01
+C0093,Agus Wijaya,Tangerang Selatan,low,2024-01-01
+C0094,Hendra Pratama,Jakarta Timur,low,2024-01-01
+C0095,Lia Santoso,Depok,high,2024-01-01
+C0096,Budi Setiawan,Jakarta Timur,low,2024-01-01
+C0097,Maya Kusuma,Jakarta Timur,medium,2024-01-01
+C0098,Fitri Rahayu,Depok,low,2024-01-01
+C0099,Dimas Saputra,Jakarta Timur,medium,2024-01-01
+C0100,Rizky Setiawan,Bandung,low,2024-01-01
+C0101,Budi Pratama,Jakarta Timur,low,2024-01-01
+C0102,Sari Hidayat,Jakarta Timur,low,2024-01-01
+C0103,Yudi Kusuma,Bogor,medium,2024-01-01
+C0104,Andi Pratama,Jakarta Barat,low,2024-01-01
+C0105,Rina Lestari,Tangerang,medium,2024-01-01
+C0106,Budi Lestari,Depok,high,2024-01-01
+C0107,Fitri Wijaya,Jakarta Barat,medium,2024-01-01
+C0108,Hendra Rahayu,Bogor,medium,2024-01-01
+C0109,Dewi Wijaya,Bogor,low,2024-01-01
+C0109,Dewi Wijaya,Jakarta Selatan,low,2026-06-20
+C0110,Dimas Lestari,Tangerang,medium,2024-01-01
+C0111,Fitri Pratama,Bogor,high,2024-01-01
+C0112,Dewi Setiawan,Bekasi,low,2024-01-01
+C0113,Rina Pratama,Bandung,medium,2024-01-01
+C0113,Rina Pratama,Jakarta Timur,medium,2026-10-15
+C0114,Dewi Kusuma,Jakarta Selatan,medium,2024-01-01
+C0115,Rizky Kusuma,Tangerang Selatan,medium,2024-01-01
+C0116,Andi Setiawan,Bandung,medium,2024-01-01
+C0117,Andi Saputra,Depok,high,2024-01-01
+C0117,Andi Saputra,Bandung,high,2026-02-05
+C0118,Wahyu Setiawan,Jakarta Timur,low,2024-01-01
+C0119,Yudi Wijaya,Jakarta Barat,low,2024-01-01
+C0120,Yudi Hidayat,Bogor,medium,2024-01-01
+C0121,Hendra Pratama,Depok,medium,2024-01-01
+C0122,Fitri Rahayu,Jakarta Barat,low,2024-01-01
+C0122,Fitri Rahayu,Bogor,low,2026-01-13
+C0123,Dimas Lestari,Bogor,medium,2024-01-01
+C0124,Rina Kusuma,Bandung,low,2024-01-01
+C0125,Andi Hidayat,Bogor,low,2024-01-01
+C0126,Yudi Pratama,Bandung,high,2024-01-01
+C0127,Hendra Lestari,Jakarta Barat,low,2024-01-01
+C0128,Maya Pratama,Depok,low,2024-01-01
+C0129,Maya Santoso,Bandung,low,2024-01-01
+C0129,Maya Santoso,Bekasi,low,2026-03-27
+C0130,Rizky Rahayu,Tangerang,high,2024-01-01
+C0131,Ayu Rahayu,Jakarta Barat,low,2024-01-01
+C0132,Andi Rahayu,Tangerang,high,2024-01-01
+C0133,Agus Setiawan,Bekasi,low,2024-01-01
+C0134,Maya Pratama,Depok,low,2024-01-01
+C0135,Fitri Nugroho,Jakarta Timur,low,2024-01-01
+C0136,Lia Hidayat,Bekasi,medium,2024-01-01
+C0137,Hendra Lestari,Bogor,medium,2024-01-01
+C0138,Nurul Nugroho,Tangerang,low,2024-01-01
+C0139,Ayu Hidayat,Bekasi,low,2024-01-01
+C0140,Wahyu Pratama,Depok,high,2024-01-01
+C0141,Hendra Kusuma,Tangerang,medium,2024-01-01
+C0142,Andi Wijaya,Tangerang,low,2024-01-01
+C0143,Maya Rahayu,Tangerang,low,2024-01-01
+C0144,Dimas Hidayat,Bandung,medium,2024-01-01
+C0145,Sari Kusuma,Jakarta Selatan,medium,2024-01-01
+C0145,Sari Kusuma,Depok,medium,2025-06-22
+C0146,Andi Setiawan,Bekasi,medium,2024-01-01
+C0147,Wahyu Hidayat,Tangerang Selatan,high,2024-01-01
+C0148,Ayu Pratama,Jakarta Barat,low,2024-01-01
+C0149,Dewi Wijaya,Jakarta Selatan,low,2024-01-01
+C0150,Dimas Nugroho,Bekasi,low,2024-01-01
+C0151,Yudi Pratama,Jakarta Timur,high,2024-01-01
+C0152,Budi Nugroho,Jakarta Barat,low,2024-01-01
+C0153,Rina Setiawan,Jakarta Barat,medium,2024-01-01
+C0154,Hendra Hidayat,Bandung,low,2024-01-01
+C0155,Ayu Pratama,Bekasi,high,2024-01-01
+C0156,Fitri Wijaya,Bogor,medium,2024-01-01
+C0157,Agus Lestari,Tangerang,low,2024-01-01
+C0157,Agus Lestari,Depok,low,2026-10-24
+C0158,Maya Nugroho,Bogor,low,2024-01-01
+C0159,Ayu Lestari,Jakarta Barat,medium,2024-01-01
+C0160,Rizky Pratama,Bogor,medium,2024-01-01
+C0161,Yudi Nugroho,Bogor,high,2024-01-01
+C0162,Maya Setiawan,Jakarta Barat,high,2024-01-01
+C0163,Ayu Saputra,Jakarta Selatan,medium,2024-01-01
+C0164,Wahyu Saputra,Depok,high,2024-01-01
+C0165,Dimas Lestari,Jakarta Timur,low,2024-01-01
+C0166,Dimas Kusuma,Tangerang Selatan,low,2024-01-01
+C0166,Dimas Kusuma,Jakarta Timur,low,2025-09-11
+C0167,Wahyu Pratama,Bandung,high,2024-01-01
+C0167,Wahyu Pratama,Tangerang Selatan,high,2026-07-25
+C0168,Rizky Pratama,Jakarta Barat,medium,2024-01-01
+C0169,Dimas Pratama,Jakarta Selatan,high,2024-01-01
+C0170,Dimas Saputra,Jakarta Barat,high,2024-01-01
+C0170,Dimas Saputra,Tangerang,high,2026-01-27
+C0171,Maya Lestari,Tangerang,low,2024-01-01
+C0171,Maya Lestari,Tangerang Selatan,low,2026-08-29
+C0172,Nurul Hidayat,Bekasi,low,2024-01-01
+C0173,Maya Saputra,Jakarta Selatan,low,2024-01-01
+C0174,Lia Setiawan,Tangerang Selatan,low,2024-01-01
+C0174,Lia Setiawan,Jakarta Barat,low,2026-02-02
+C0175,Ayu Setiawan,Tangerang Selatan,low,2024-01-01
+C0176,Wahyu Hidayat,Bekasi,high,2024-01-01
+C0177,Maya Nugroho,Tangerang Selatan,low,2024-01-01
+C0178,Maya Kusuma,Bogor,low,2024-01-01
+C0179,Dimas Rahayu,Tangerang,low,2024-01-01
+C0180,Maya Hidayat,Bekasi,high,2024-01-01
+C0181,Andi Santoso,Bekasi,high,2024-01-01
+C0182,Maya Lestari,Jakarta Selatan,low,2024-01-01
+C0183,Andi Wijaya,Tangerang,high,2024-01-01
+C0184,Maya Rahayu,Bekasi,medium,2024-01-01
+C0185,Agus Hidayat,Jakarta Selatan,medium,2024-01-01
+C0186,Rizky Nugroho,Jakarta Selatan,medium,2024-01-01
+C0187,Nurul Hidayat,Jakarta Barat,high,2024-01-01
+C0188,Yudi Pratama,Jakarta Barat,high,2024-01-01
+C0189,Fitri Kusuma,Bandung,low,2024-01-01
+C0190,Budi Hidayat,Bandung,low,2024-01-01
+C0191,Andi Setiawan,Jakarta Timur,high,2024-01-01
+C0192,Dewi Lestari,Jakarta Barat,low,2024-01-01
+C0193,Yudi Setiawan,Depok,medium,2024-01-01
+C0194,Wahyu Hidayat,Jakarta Timur,low,2024-01-01
+C0194,Wahyu Hidayat,Bekasi,low,2026-04-08
+C0195,Ayu Pratama,Tangerang,low,2024-01-01
+C0196,Dimas Rahayu,Jakarta Selatan,medium,2024-01-01
+C0197,Lia Setiawan,Tangerang Selatan,high,2024-01-01
+C0198,Ayu Setiawan,Jakarta Timur,high,2024-01-01
+C0199,Rina Lestari,Jakarta Barat,low,2024-01-01
+C0200,Rina Pratama,Jakarta Selatan,medium,2024-01-01
+C0201,Rina Santoso,Jakarta Timur,low,2024-01-01
+C0202,Wahyu Pratama,Depok,medium,2024-01-01
+C0203,Budi Santoso,Jakarta Selatan,low,2024-01-01
+C0204,Hendra Pratama,Bandung,low,2024-01-01
+C0205,Fitri Saputra,Tangerang Selatan,medium,2024-01-01
+C0206,Andi Wijaya,Tangerang Selatan,medium,2024-01-01
+C0207,Dewi Santoso,Tangerang Selatan,low,2024-01-01
+C0208,Fitri Setiawan,Jakarta Selatan,low,2024-01-01
+C0209,Rizky Kusuma,Bandung,low,2024-01-01
+C0209,Rizky Kusuma,Jakarta Barat,low,2026-06-06
+C0210,Dewi Rahayu,Bandung,low,2024-01-01
+C0211,Maya Rahayu,Bekasi,low,2024-01-01
+C0212,Dimas Kusuma,Tangerang,low,2024-01-01
+C0213,Agus Pratama,Jakarta Selatan,medium,2024-01-01
+C0213,Agus Pratama,Bogor,medium,2026-04-29
+C0214,Dimas Setiawan,Bandung,low,2024-01-01
+C0215,Lia Pratama,Tangerang,high,2024-01-01
+C0216,Hendra Kusuma,Jakarta Barat,high,2024-01-01
+C0217,Wahyu Kusuma,Jakarta Timur,medium,2024-01-01
+C0218,Yudi Hidayat,Jakarta Selatan,high,2024-01-01
+C0219,Ayu Pratama,Tangerang,high,2024-01-01
+C0219,Ayu Pratama,Tangerang Selatan,high,2026-06-17
+C0220,Rizky Nugroho,Bekasi,medium,2024-01-01
+C0221,Yudi Pratama,Jakarta Timur,low,2024-01-01
+C0222,Lia Santoso,Bogor,medium,2024-01-01
+C0223,Hendra Wijaya,Jakarta Barat,low,2024-01-01
+C0223,Hendra Wijaya,Jakarta Selatan,low,2025-09-26
+C0224,Andi Setiawan,Depok,high,2024-01-01
+C0225,Budi Setiawan,Bogor,low,2024-01-01
+C0226,Maya Saputra,Jakarta Selatan,low,2024-01-01
+C0227,Dimas Pratama,Tangerang Selatan,medium,2024-01-01
+C0228,Agus Nugroho,Depok,low,2024-01-01
+C0229,Nurul Saputra,Bogor,medium,2024-01-01
+C0230,Agus Santoso,Tangerang Selatan,low,2024-01-01
+C0231,Agus Hidayat,Jakarta Barat,medium,2024-01-01
+C0232,Wahyu Kusuma,Bogor,low,2024-01-01
+C0233,Rina Kusuma,Tangerang,low,2024-01-01
+C0234,Ayu Nugroho,Bogor,low,2024-01-01
+C0235,Sari Santoso,Depok,low,2024-01-01
+C0236,Rizky Hidayat,Bogor,low,2024-01-01
+C0236,Rizky Hidayat,Jakarta Barat,low,2025-11-27
+C0237,Rizky Kusuma,Bandung,medium,2024-01-01
+C0238,Rina Pratama,Jakarta Timur,high,2024-01-01
+C0238,Rina Pratama,Bekasi,high,2026-09-14
+C0239,Agus Saputra,Jakarta Timur,medium,2024-01-01
+C0240,Lia Hidayat,Tangerang,low,2024-01-01
+C0241,Nurul Setiawan,Jakarta Barat,high,2024-01-01
+C0242,Agus Kusuma,Tangerang,low,2024-01-01
+C0243,Agus Kusuma,Bogor,medium,2024-01-01
+C0244,Nurul Pratama,Bandung,medium,2024-01-01
+C0245,Hendra Saputra,Jakarta Selatan,medium,2024-01-01
+C0246,Rizky Lestari,Tangerang,low,2024-01-01
+C0247,Rizky Pratama,Tangerang Selatan,high,2024-01-01
+C0248,Wahyu Setiawan,Jakarta Barat,medium,2024-01-01
+C0249,Yudi Saputra,Tangerang Selatan,low,2024-01-01
+C0250,Maya Hidayat,Bekasi,low,2024-01-01
+C0250,Maya Hidayat,Bandung,low,2026-09-06
+C0251,Sari Santoso,Jakarta Selatan,high,2024-01-01
+C0251,Sari Santoso,Tangerang,high,2026-11-02
+C0252,Dimas Rahayu,Bandung,high,2024-01-01
+C0253,Sari Rahayu,Depok,low,2024-01-01
+C0254,Rizky Santoso,Jakarta Barat,low,2024-01-01
+C0255,Yudi Pratama,Bandung,medium,2024-01-01
+C0255,Yudi Pratama,Jakarta Barat,medium,2026-08-24
+C0256,Nurul Saputra,Jakarta Selatan,high,2024-01-01
+C0257,Yudi Setiawan,Bekasi,medium,2024-01-01
+C0258,Agus Saputra,Tangerang,medium,2024-01-01
+C0259,Andi Setiawan,Tangerang Selatan,low,2024-01-01
+C0260,Rizky Saputra,Bogor,high,2024-01-01
+C0261,Dimas Wijaya,Tangerang,low,2024-01-01
+C0262,Yudi Wijaya,Bandung,low,2024-01-01
+C0263,Rina Santoso,Jakarta Selatan,low,2024-01-01
+C0264,Yudi Rahayu,Depok,low,2024-01-01
+C0265,Agus Hidayat,Tangerang,medium,2024-01-01
+C0266,Sari Saputra,Tangerang Selatan,medium,2024-01-01
+C0267,Nurul Setiawan,Tangerang Selatan,medium,2024-01-01
+C0267,Nurul Setiawan,Jakarta Timur,medium,2026-01-30
+C0268,Wahyu Setiawan,Bogor,medium,2024-01-01
+C0269,Fitri Nugroho,Depok,low,2024-01-01
+C0270,Ayu Lestari,Jakarta Selatan,medium,2024-01-01
+C0271,Wahyu Rahayu,Bogor,medium,2024-01-01
+C0272,Lia Wijaya,Depok,high,2024-01-01
+C0273,Andi Santoso,Jakarta Barat,high,2024-01-01
+C0274,Dewi Nugroho,Tangerang,low,2024-01-01
+C0275,Andi Rahayu,Bandung,low,2024-01-01
+C0276,Fitri Rahayu,Jakarta Selatan,high,2024-01-01
+C0277,Dimas Nugroho,Jakarta Selatan,low,2024-01-01
+C0278,Rina Lestari,Bekasi,low,2024-01-01
+C0278,Rina Lestari,Jakarta Timur,low,2025-10-28
+C0279,Rizky Santoso,Bogor,high,2024-01-01
+C0280,Rizky Rahayu,Jakarta Barat,medium,2024-01-01
+C0281,Budi Hidayat,Depok,high,2024-01-01
+C0282,Lia Pratama,Bogor,low,2024-01-01
+C0283,Fitri Kusuma,Jakarta Barat,low,2024-01-01
+C0284,Ayu Setiawan,Bandung,low,2024-01-01
+C0285,Fitri Wijaya,Bogor,low,2024-01-01
+C0286,Fitri Setiawan,Jakarta Timur,low,2024-01-01
+C0287,Rina Pratama,Bandung,medium,2024-01-01
+C0288,Budi Kusuma,Jakarta Barat,low,2024-01-01
+C0289,Rina Hidayat,Bekasi,low,2024-01-01
+C0289,Rina Hidayat,Bogor,low,2025-09-15
+C0290,Yudi Wijaya,Bekasi,low,2024-01-01
+C0291,Nurul Rahayu,Jakarta Barat,medium,2024-01-01
+C0292,Agus Rahayu,Bekasi,low,2024-01-01
+C0292,Agus Rahayu,Bogor,low,2025-07-13
+C0293,Yudi Hidayat,Bandung,low,2024-01-01
+C0294,Ayu Hidayat,Bekasi,medium,2024-01-01
+C0295,Rina Santoso,Jakarta Selatan,low,2024-01-01
+C0296,Lia Kusuma,Jakarta Barat,high,2024-01-01
+C0297,Nurul Rahayu,Jakarta Barat,low,2024-01-01
+C0298,Andi Pratama,Jakarta Timur,low,2024-01-01
+C0299,Nurul Nugroho,Bogor,low,2024-01-01
+C0299,Nurul Nugroho,Jakarta Selatan,low,2026-04-10
+C0300,Wahyu Setiawan,Jakarta Timur,low,2024-01-01

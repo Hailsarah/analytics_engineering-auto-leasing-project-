@@ -1,0 +1,7 @@
+auto_leasing:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: leasing.duckdb
+      threads: 1
