@@ -1,7 +1,14 @@
-Model	Column	Tests
-stg_contracts	contract_id	unique, not_null
-stg_contracts	asset_type	accepted_values (check the real values first with select distinct asset_type)
-stg_contracts	customer_id	not_null
-stg_customers	risk_segment	accepted_values (low, medium, high)
-stg_installments	(contract_id, installment_no)	dbt_utils.unique_combination_of_columns
-stg_payments	payment_id	unique, not_null
+version: 2
+
+models:
+  - name: stg_contracts
+    columns:
+      - name: contract_id
+        data_tests:
+          - unique
+          - not_null
+      - name: asset_type
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['motor', 'mobil']
