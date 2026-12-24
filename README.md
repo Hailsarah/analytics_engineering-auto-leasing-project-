@@ -8,7 +8,7 @@ An analytics-engineering project that models an auto-leasing (installment financ
 
 ## Architecture
 
-![Lineage graph](.docs/lineaage-graph-auto-leasing.png)
+![Lineage graph](docs/lineage.png)
 
 | Layer | Models | Purpose |
 |---|---|---|
@@ -98,5 +98,5 @@ models/
   marts/      dim_* and fct_installments, plus schema.yml tests
 analysis/     collection_rate_by_month.sql, par30.sql
 tests/        negative_days_past_due.sql
-.docs/         lineaage-graph-auto-leasing.png
+docs/         lineage.png
 ```
