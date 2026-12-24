@@ -96,7 +96,7 @@ seeds/        raw CSVs
 models/
   staging/    stg_* views
   marts/      dim_* and fct_installments, plus schema.yml tests
-analysis/     collection_rate_by_month.sql, par30.sql
+analyses/     collection_rate_by_month.sql, par30.sql
 tests/        negative_days_past_due.sql
 docs/         lineage.png
 ```
